@@ -7,9 +7,7 @@
 //   canon graph <paper_num> [depth]
 //   canon paper <paper_num>
 
-const { claim, drill } = require('@superinstance/canon-claim');
-const { getHex, stateHash } = require('@superinstance/canon-hash');
-const { fetchCanon, renderGraph } = require('@superinstance/canon-graph');
+const { claim, drill, stateHash, fetchCanon, renderGraph } = require('../index.js');
 
 async function main() {
   const args = process.argv.slice(2);
