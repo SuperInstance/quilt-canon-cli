@@ -1,5 +1,5 @@
 {
-  "name": "@superinstance/quilt-canon-cli-gh",
+  "name": "@superinstance/quilt-canon-cli",
   "version": "0.1.2",
   "description": "A unified CLI for the Live Canon. `canon claim`, `canon drill`, `canon hash`, `canon graph`, `canon paper`. Wraps the @superinstance/canon-*, @superinstance/live-canon packages.",
   "main": "index.js",
@@ -8,10 +8,12 @@
   },
   "files": [
     "bin/canon",
+    "index.js",
     "README.md"
   ],
   "scripts": {
-    "test": "node test/test.js"
+    "test": "node test/test.js",
+    "test:publish": "node --test test/publish.test.mjs"
   },
   "dependencies": {
     "@superinstance/canon-claim": "^0.1.0",
@@ -36,6 +38,9 @@
     "node": ">=18.0.0"
   },
   "publishConfig": {
-    "registry": "https://npm.pkg.github.com"
+    "registry": "https://registry.npmjs.org"
+  },
+  "bugs": {
+    "url": "https://github.com/SuperInstance/quilt-canon-cli/issues"
   }
 }
